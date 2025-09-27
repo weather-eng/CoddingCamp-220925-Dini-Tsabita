@@ -1,0 +1,153 @@
+.logo {
+    height: 55px;
+    background-color: lightgray;
+    width: 55px;
+    border-radius: 50%;
+    background-image: url(https://i.pinimg.com/736x/57/ab/5b/57ab5b969b45db1a2c0eb925e7afc418.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.banner {
+    width: 100%;
+    height: 550px;
+    color: #FEFDFC;
+    font-size: 27px;
+    font-weight: 300;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://i.pinimg.com/1200x/f8/a5/3b/f8a53b51e3cca9831cb69746fa54f822.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    line-height: 75px;
+}
+
+.banner h1{
+        font-size: 5rem;
+    }
+.main-header {
+    height: 100px;
+    justify-content: space-between;
+
+}
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Poppins&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+nav { 
+    float: right;
+    line-height: 100PX;
+}
+nav {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 75px;
+    background: #E8CDDE;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+    z-index: 1000;
+    
+}
+
+nav .navbar {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    background-color: #E8CDDE;
+    margin: auto;
+}
+
+nav .navbar .logo a {
+    display: block;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    overflow: hidden;
+     text-align: center;
+    text-indent: -9999px;
+}
+
+nav .navbar .menu a {
+    color: #FEFDFC;
+    font-size: 27px;
+    font-weight: 600;
+    text-decoration: none;   
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    line-height: 75px;
+}
+
+nav .navbar .menu {
+    display: flex;
+}
+
+nav .navbar .menu li {
+    list-style: none; 
+    margin: 0 15px;
+}
+
+.navbar .menu li {
+    list-style: none;
+    margin: 0 15px
+    }
+.navbar .menu li {
+    color:#E8CDDE;
+    font-size: 17px;
+    font-weight: 500;
+    text-decoration: none;
+     text-align: center;
+}
+
+section{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #D6F4FE;
+    font-size: 70px;
+
+}
+<style>
+    div {
+        display: flex 
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+div img { 
+    height: 150px;
+    background-color: lightgray;
+    width: 150px;
+    border-radius: 50%;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    cursor: pointer;
+    transition: 400ms;
+    background-size: cover;
+    background-position: center;
+}
+
+div img:hover {
+    filter: grayscale(1);
+    transform: scale(1.03);
+}
+
+body {
+    background: #624980;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
